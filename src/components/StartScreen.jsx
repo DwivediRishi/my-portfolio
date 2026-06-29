@@ -55,7 +55,7 @@ export default function StartScreen({ onStart }) {
           onClick={onStart}
           whileHover={{ scale: 1.04 }}
           whileTap={{ scale: 0.97 }}
-          className="shine mt-8 rounded-2xl bg-gold px-10 py-4 font-display text-xl font-extrabold text-night-900 shadow-[0_8px_0_#c8901a]"
+          className="shine mt-8 rounded-2xl bg-white px-10 py-4 font-display text-xl font-extrabold text-gold shadow-[0_6px_0_#b8860b,0_0_24px_6px_rgba(255,207,63,0.45)] border-2 border-gold hover:shadow-[0_6px_0_#b8860b,0_0_36px_10px_rgba(255,207,63,0.6)]"
         >
           ▶ Start Driving
         </motion.button>
